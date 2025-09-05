@@ -1,0 +1,92 @@
+.dss-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+  padding: 40px;
+  background-color: #f4f7fa;
+  height: 100vh;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.dss-form-card, .dss-results-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.dss-form-card h3, .dss-results-card h3 {
+  margin-top: 0;
+  color: #333;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 15px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.form-group input, .form-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.dss-submit-button {
+  width: 100%;
+  padding: 15px;
+  background-color: #4A90E2;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.schemes-list {
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.scheme-item {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.scheme-item h4 {
+  margin-top: 0;
+  color: #4A90E2;
+}
+
+.apply-button {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: #EBF2FA;
+  border: 1px solid #4A90E2;
+  color: #4A90E2;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.no-results {
+  color: #888;
+  text-align: center;
+  margin-top: 50px;
+}
