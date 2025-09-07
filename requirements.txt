@@ -1,0 +1,41 @@
+# Core Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+python-multipart==0.0.6
+
+# Database
+psycopg2-binary==2.9.9
+pymongo==4.6.0
+sqlalchemy==2.0.23
+alembic==1.13.1
+
+# Geospatial
+geoalchemy2==0.14.2
+shapely==2.0.2
+geopandas==0.14.1
+rasterio==1.3.9
+folium==0.15.1
+
+# AI/ML
+scikit-learn==1.3.2
+tensorflow==2.15.0
+torch==2.1.1
+opencv-python==4.8.1.78
+numpy==1.24.4
+pandas==2.1.4
+
+# Image Processing
+Pillow==10.1.0
+requests==2.31.0
+
+# Authentication & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.0
+
+# Utilities
+celery==5.3.4
+redis==5.0.1
+python-dateutil==2.8.2
+pytz==2023.3
